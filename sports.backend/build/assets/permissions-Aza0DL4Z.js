@@ -1,0 +1,1 @@
+import{t as e}from"./api-ao3v_Nhb.js";var t=()=>e.get(`/admin/permissions`),n=()=>e.get(`/admin/permissions/modules`),r=t=>e.post(`/admin/permissions`,t),i=(t,n)=>e.put(`/admin/permissions/${t}`,n),a=t=>e.delete(`/admin/permissions/${t}`);export{i as a,t as i,a as n,n as r,r as t};

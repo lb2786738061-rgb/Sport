@@ -1,0 +1,1 @@
+function e(e){if(!e)return`-`;let t=new Date(e),n=e=>e.toString().padStart(2,`0`);return`${t.getFullYear()}-${n(t.getMonth()+1)}-${n(t.getDate())} ${n(t.getHours())}:${n(t.getMinutes())}`}function t(e){return e==null?`-`:`¥${e.toFixed(2)}`}export{t as n,e as t};
